@@ -59,9 +59,6 @@ public class BattleshipCli {
 		Board b1 = new Board(config.getRows(), config.getCols());
 		Board b2 = new Board(config.getRows(), config.getCols());
 
-		// for now, random placement, allow manual w cli later
-		// BoardUtils.setupBoardInteractive(b1);
-		// setupBoardInteractive(b2);
 		BoardUtils.randomFleetPlacement(b1);
 		BoardUtils.randomFleetPlacement(b2);
 

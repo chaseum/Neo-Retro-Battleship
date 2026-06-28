@@ -1,7 +1,33 @@
 package com.chase.battleship.gui;
 
-import com.chase.battleship.core.*;
-import javafx.animation.*;
+import java.util.concurrent.ThreadLocalRandom;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+import com.chase.battleship.core.AbilityStatus;
+import com.chase.battleship.core.AbilityTarget;
+import com.chase.battleship.core.AbilityType;
+import com.chase.battleship.core.Board;
+import com.chase.battleship.core.CellState;
+import com.chase.battleship.core.Coordinate;
+import com.chase.battleship.core.FireAction;
+import com.chase.battleship.core.GameState;
+import com.chase.battleship.core.PlayerAbilities;
+import com.chase.battleship.core.PlayerState;
+import com.chase.battleship.core.Ship;
+import com.chase.battleship.core.ShipType;
+import com.chase.battleship.core.TurnAction;
+import com.chase.battleship.core.TurnResult;
+import com.chase.battleship.core.UseAbilityAction;
+
+import javafx.animation.Animation;
+import javafx.animation.FadeTransition;
+import javafx.animation.KeyFrame;
+import javafx.animation.KeyValue;
+import javafx.animation.ParallelTransition;
+import javafx.animation.PauseTransition;
+import javafx.animation.SequentialTransition;
+import javafx.animation.Timeline;
 import javafx.application.Platform;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
@@ -9,20 +35,24 @@ import javafx.scene.Node;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.Slider;
+import javafx.scene.effect.ColorAdjust;
+import javafx.scene.effect.DropShadow;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.input.KeyCode;
-import javafx.scene.layout.*;
+import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.ColumnConstraints;
+import javafx.scene.layout.GridPane;
+import javafx.scene.layout.HBox;
+import javafx.scene.layout.Pane;
+import javafx.scene.layout.Priority;
+import javafx.scene.layout.Region;
 import javafx.scene.layout.RowConstraints;
-import javafx.scene.effect.ColorAdjust;
-import javafx.scene.effect.DropShadow;
+import javafx.scene.layout.StackPane;
+import javafx.scene.layout.VBox;
 import javafx.scene.paint.Color;
 import javafx.scene.shape.Rectangle;
 import javafx.util.Duration;
-import java.util.concurrent.ThreadLocalRandom;
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
 
 public class PlayingScreen extends BaseScreen {
 
