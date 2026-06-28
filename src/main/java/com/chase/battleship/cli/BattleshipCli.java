@@ -3,8 +3,6 @@ package com.chase.battleship.cli;
 import com.chase.battleship.core.*;
 import com.chase.battleship.ai.DecisionTreeAI;
 import com.chase.battleship.ai.PlayerAgent;
-import com.chase.battleship.net.OnlineHost;
-import com.chase.battleship.net.OnlineClient;
 
 import java.util.Scanner;
 

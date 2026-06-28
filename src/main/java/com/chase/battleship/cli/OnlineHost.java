@@ -1,9 +1,10 @@
-package com.chase.battleship.net;
+package com.chase.battleship.cli;
 
 import com.chase.battleship.ai.PlayerAgent;
-import com.chase.battleship.cli.TerminalHumanAgent;
 import com.chase.battleship.core.*;
-import com.chase.battleship.cli.BoardPrinter;
+import com.chase.battleship.net.NetUtil;
+import com.chase.battleship.net.Protocol;
+import com.chase.battleship.net.RendezvousClient;
 
 import java.io.*;
 import java.net.ServerSocket;

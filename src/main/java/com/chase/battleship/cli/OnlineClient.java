@@ -1,6 +1,7 @@
-package com.chase.battleship.net;
+package com.chase.battleship.cli;
 
 import com.chase.battleship.core.GameConfig;
+import com.chase.battleship.net.RendezvousClient;
 
 import java.io.*;
 import java.net.Socket;
